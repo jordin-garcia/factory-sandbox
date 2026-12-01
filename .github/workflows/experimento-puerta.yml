@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - env:
-          MARCA: v1
+          MARCA: v2
           EVENTO: ${{ github.event_name }}
           ACCION: ${{ github.event.action }}
           REF: ${{ github.ref }}
